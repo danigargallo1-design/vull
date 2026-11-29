@@ -1,0 +1,4 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": { "api/newsletter/*.js": { "maxDuration": 60 } }
+}

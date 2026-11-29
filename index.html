@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>VULL — Hecho para Más | Ropa Deportiva Unisex Premium</title>
+<meta name="description" content="VULL es una marca de ropa deportiva unisex premium diseñada para la disciplina y el rendimiento. Descubre las camisetas sin mangas, con cremallera y gris jaspeado, y los pantalones de entrenamiento.">
+<meta name="author" content="VULL">
+<meta property="og:title" content="VULL — Hecho para Más">
+<meta property="og:description" content="Ve más allá de lo que creías posible. Prendas esenciales, detalles cuidados, hechas para moverse contigo.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..600;1,9..40,400&amp;family=Manrope:wght@500;600;700;800&amp;display=swap">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<div class="flex min-h-screen flex-col bg-background text-foreground">
+<header id="site-header" class="sticky top-0 z-50 h-[var(--header-height)] bg-background border-b transition-colors duration-200 border-transparent">
+  <div class="vull-container flex h-full items-center justify-between gap-6">
+    <a href="index.html" aria-label="Inicio de VULL" class="flex items-center gap-3 pr-[0.28em] text-foreground transition-opacity hover:opacity-70">
+      <img class="vull-logo" src="img/vull-logo.png" alt="" aria-hidden="true" width="1144" height="510">
+      <span class="font-display text-xl font-extrabold uppercase leading-none tracking-[0.28em]">VULL</span>
+    </a>
+    <nav class="hidden items-center gap-9 md:flex" aria-label="Navegación principal">
+      <a href="productos.index.html" class="vull-nav-link">TIENDA</a>
+      <a href="#footer" class="vull-nav-link">NOSOTROS</a>
+      <button type="button" data-open-search aria-controls="search-panel" aria-expanded="false" class="vull-nav-link cursor-pointer">BUSCAR</button>
+      <button type="button" data-open-bag aria-controls="bag-drawer" aria-expanded="false" class="vull-nav-link cursor-pointer">BOLSA (<span data-bag-count>0</span>)</button>
+    </nav>
+    <div class="flex items-center gap-5 md:hidden">
+      <button type="button" data-open-bag aria-controls="bag-drawer" aria-expanded="false" class="vull-nav-link cursor-pointer">BOLSA (<span data-bag-count>0</span>)</button>
+      <button type="button" id="mobile-toggle" aria-label="Abrir menú de navegación" aria-controls="mobile-menu" aria-expanded="false" class="inline-flex h-8 w-8 flex-col items-center justify-center gap-[5px] cursor-pointer">
+        <span class="block h-[1.5px] w-[22px] bg-foreground transition-transform duration-200"></span>
+        <span class="block h-[1.5px] w-[22px] bg-foreground transition-transform duration-200"></span>
+      </button>
+    </div>
+  </div>
+</header>
+<nav id="mobile-menu" hidden aria-label="Navegación móvil" class="fixed inset-x-0 top-[var(--header-height)] z-40 flex flex-col gap-5 border-b border-border bg-background px-[var(--gutter)] pt-7 pb-9 md:hidden">
+  <a href="productos.index.html" data-close-mobile class="vull-nav-link w-fit text-sm tracking-[0.18em]">TIENDA</a>
+  <a href="#footer" data-close-mobile class="vull-nav-link w-fit text-sm tracking-[0.18em]">NOSOTROS</a>
+  <button type="button" data-close-mobile data-open-search class="vull-nav-link w-fit cursor-pointer text-sm tracking-[0.18em]">BUSCAR</button>
+</nav>
+<div class="flex-1">
+<main>
+<section class="vull-hero" aria-label="Campaña editorial de VULL">
+  <div class="absolute inset-0" aria-live="off" id="hero-slides"></div>
+  <div class="vull-hero-scrim" aria-hidden="true"></div>
+  <div class="vull-container relative z-[3] flex h-full flex-col justify-end pt-12 pb-[clamp(4.5rem,9vh,6.5rem)] text-surface-pure">
+    <div class="max-w-[640px]">
+      <h1 class="m-0 font-display text-[clamp(3.5rem,9vw,6.75rem)] font-extrabold uppercase leading-[0.94] tracking-[0.24em] text-surface-pure">VULL</h1>
+      <p class="mt-5 font-display text-[clamp(1rem,2vw,1.375rem)] font-semibold uppercase tracking-[0.22em] text-surface-inverse-foreground">HECHO PARA MÁS.</p>
+      <p class="mt-2.5 text-[clamp(0.9375rem,1.3vw,1.0625rem)] tracking-[0.02em] text-surface-inverse-foreground/85">Ve más allá de lo que creías posible.</p>
+      <a href="productos.index.html" class="group mt-9 inline-flex items-center gap-3 bg-background px-7 py-4 text-xs font-semibold uppercase tracking-[0.16em] text-foreground transition-colors duration-200 hover:bg-surface-pure">
+        <span>DESCUBRE LA COLECCIÓN</span>
+        <span aria-hidden="true" class="inline-block transition-transform duration-200 group-hover:translate-x-1">&rarr;</span>
+      </a>
+    </div>
+  </div>
+  <div class="pointer-events-none absolute inset-x-0 bottom-[clamp(1.25rem,3vh,2rem)] z-[4]" aria-hidden="true">
+    <div class="vull-container flex items-center gap-2.5" id="hero-bars"></div>
+  </div>
+</section>
+<div class="vull-ticker" role="marquee" aria-label="VULL — Built for more — No vinimos a conformarnos"><div class="vull-ticker-track"><div class="vull-ticker-group"><span>VULL</span><span>—</span><span>BUILT FOR MORE</span><span>—</span><span>NO VINIMOS A CONFORMARNOS</span><span>—</span><span>VULL</span><span>—</span><span>BUILT FOR MORE</span><span>—</span><span>NO VINIMOS A CONFORMARNOS</span><span>—</span></div><div class="vull-ticker-group" aria-hidden="true"><span>VULL</span><span>—</span><span>BUILT FOR MORE</span><span>—</span><span>NO VINIMOS A CONFORMARNOS</span><span>—</span><span>VULL</span><span>—</span><span>BUILT FOR MORE</span><span>—</span><span>NO VINIMOS A CONFORMARNOS</span><span>—</span></div></div></div>
+<section id="collection" aria-labelledby="collection-heading" class="bg-background py-[clamp(4.5rem,9vw,8.5rem)]">
+  <div class="vull-container">
+    <header class="vull-collection-head">
+      <div>
+        <h2 id="collection-heading" class="vull-collection-title">NUESTROS PRODUCTOS.</h2>
+        <p class="vull-collection-sub">Prendas esenciales. Detalles cuidados. Hechas para moverse contigo.</p>
+      </div>
+      <a href="productos.index.html" class="vull-collection-all">VER TODA LA COLECCIÓN <span aria-hidden="true">&rarr;</span></a>
+    </header>
+    <div id="product-grid" class="vull-product-grid"></div>
+  </div>
+</section>
+<section id="philosophy" class="vull-statement" aria-labelledby="statement-heading">
+  <div class="vull-statement-media" aria-hidden="true">
+    <img src="img/brand-statement.jpg" alt="" width="1920" height="1088" loading="lazy" decoding="async">
+  </div>
+  <div class="vull-statement-scrim" aria-hidden="true"></div>
+  <div class="vull-container vull-statement-inner">
+    <div class="vull-statement-copy">
+      <p class="vull-statement-eyebrow vull-fade">VULL / OUR PHILOSOPHY</p>
+      <h2 id="statement-heading" class="vull-statement-title vull-fade"><span>NO VINIMOS A</span><span>CONFORMARNOS.</span></h2>
+      <p class="vull-statement-text vull-fade">No se trata solamente de entrenar. Se trata de avanzar, superar tus límites y construir tu propia versión cada día.</p>
+      <a href="#footer" class="vull-statement-cta vull-fade"><span>DESCUBRE VULL</span><span aria-hidden="true" class="vull-statement-arrow">&rarr;</span></a>
+    </div>
+  </div>
+</section>
+<section class="vull-trust" aria-label="Información de compra">
+  <div class="vull-container">
+    <ul class="vull-trust-list">
+      <li class="vull-trust-item vull-fade">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5z"/><path d="M3 7.5 12 12l9-4.5M12 12v9M7.5 5.25l9 4.5"/></svg>
+        <div><h3>ENVÍOS</h3><p>Información clara sobre plazos y costes de entrega.</p></div>
+      </li>
+      <li class="vull-trust-item vull-fade">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></svg>
+        <div><h3>DEVOLUCIONES</h3><p>Consulta nuestras condiciones de devolución.</p></div>
+      </li>
+      <li class="vull-trust-item vull-fade">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6z"/><path d="m8.75 12 2.25 2.25 4.25-4.5"/></svg>
+        <div><h3>CALIDAD</h3><p>Prendas diseñadas cuidando cada detalle.</p></div>
+      </li>
+    </ul>
+  </div>
+</section>
+</main>
+</div>
+<footer id="footer" class="vf" aria-label="Pie de página">
+  <div class="vf-glow" aria-hidden="true"></div>
+  <div class="vull-container vf-inner">
+    <div class="vf-top vf-reveal">
+      <div class="vf-brand">
+        <a href="index.html" class="vf-logo" aria-label="VULL, inicio"><img class="vf-symbol" src="img/vull-mark.png" alt="" aria-hidden="true" width="1162" height="527"><span class="vf-word">VULL</span></a>
+        <p class="vf-tagline">NO VINIMOS A CONFORMARNOS.</p>
+      </div>
+      <p class="vf-claim">Diseñado para quienes siempre buscan más</p>
+    </div>
+    <div class="vf-main">
+      <nav class="vf-nav vf-reveal" aria-label="Enlaces del pie">
+        <div><h3 class="vf-head">Explorar</h3><ul><li><a class="vf-link" href="productos.index.html">Todos los productos</a></li><li><a class="vf-link" href="productos.index.html">Camisetas</a></li><li><a class="vf-link" href="productos.index.html">Compresión</a></li><li><a class="vf-link" href="productos.index.html">Pantalones</a></li><li><a class="vf-link" href="productos.index.html">Sudaderas</a></li></ul></div>
+        <div><h3 class="vf-head">La marca</h3><ul><li><a class="vf-link" href="index.html#philosophy">Nuestra filosofía</a></li><li><a class="vf-link" href="#footer">Sobre VULL</a></li><li><span class="vf-link is-soon" aria-disabled="true" title="Próximamente">Nuestra identidad</span></li></ul></div>
+        <div><h3 class="vf-head">Ayuda</h3><ul><li><a class="vf-link" href="mailto:studio@vull.com">Contacto</a></li><li><span class="vf-link is-soon" aria-disabled="true" title="Próximamente">Preguntas frecuentes</span></li><li><span class="vf-link is-soon" aria-disabled="true" title="Próximamente">Guía de tallas</span></li></ul></div>
+        <div><h3 class="vf-head">Síguenos</h3><ul><li><a class="vf-link" href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a></li><li><a class="vf-link" href="https://tiktok.com" target="_blank" rel="noopener noreferrer">TikTok</a></li><li><span class="vf-link is-soon" aria-disabled="true" title="Próximamente">YouTube</span></li></ul></div>
+      </nav>
+      <section class="vf-news vf-reveal" aria-labelledby="vf-news-title">
+        <h2 id="vf-news-title" class="vf-news-title">ENTÉRATE ANTES QUE NADIE.</h2>
+        <p class="vf-news-text">Regístrate y recibe novedades, próximos lanzamientos y acceso anticipado a las nuevas colecciones de VULL.</p>
+        <form class="vf-form" id="vf-form" novalidate>
+          <div class="vf-fields">
+            <label for="vf-email" class="sr-only">Tu correo electrónico</label>
+            <input id="vf-email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" placeholder="Tu correo electrónico" aria-describedby="vf-note" required>
+            <button type="submit" disabled>QUIERO RECIBIR NOVEDADES <span aria-hidden="true">→</span></button>
+          </div>
+          <label class="vf-consent" for="vf-consent">
+            <input id="vf-consent" name="consent" type="checkbox" aria-describedby="vf-note" required disabled>
+            <span>Acepto recibir comunicaciones comerciales de VULL por correo electrónico. He leído y acepto la <a id="vf-privacy" aria-disabled="true" target="_blank" rel="noopener noreferrer">Política de Privacidad</a>.</span>
+          </label>
+          <div class="vf-trap" aria-hidden="true"><label for="vf-website">Sitio web</label><input id="vf-website" name="website" type="text" tabindex="-1" autocomplete="off" maxlength="100"></div>
+        </form>
+        <noscript><p class="vf-form-note">Activa JavaScript para solicitar la suscripción.</p></noscript>
+        <p class="vf-form-note" id="vf-note" aria-live="polite"></p>
+      </section>
+    </div>
+    <div class="vf-bottom">
+      <span>&copy; 2026 VULL. TODOS LOS DERECHOS RESERVADOS.</span>
+      <span class="vf-bottom-right">BUILT THROUGH DISCIPLINE.</span>
+    </div>
+  </div>
+</footer>
+<script src="js/newsletter.js" defer></script>
+</div>
+
+<div id="overlay-scrim" hidden aria-hidden="true" class="fixed inset-0 z-50 bg-[var(--overlay-scrim)] transition-opacity duration-200"></div>
+
+<section id="search-panel" hidden role="dialog" aria-modal="true" aria-label="Buscar en la colección" class="fixed inset-x-0 top-0 z-[60] border-b border-border bg-background pt-7 pb-10">
+  <div class="vull-container">
+    <div class="flex items-center gap-4 border-b border-foreground pb-3">
+      <label for="vull-search-input" class="sr-only">Buscar en la colección VULL</label>
+      <input id="vull-search-input" type="search" placeholder="Buscar en La Base..." autocomplete="off" class="flex-1 bg-transparent font-display text-lg text-foreground placeholder:text-muted-foreground outline-none">
+      <button type="button" data-close-overlays class="cursor-pointer text-xs uppercase tracking-[0.14em] text-muted-foreground transition-colors hover:text-foreground">CERRAR</button>
+    </div>
+    <div id="search-results" class="mt-7 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4"></div>
+  </div>
+</section>
+
+<aside id="bag-drawer" hidden role="dialog" aria-modal="true" aria-label="Bolsa de compra" class="fixed inset-y-0 right-0 z-[60] flex w-full max-w-[420px] flex-col bg-background text-foreground shadow-2xl">
+  <div class="flex items-center justify-between border-b border-border p-6">
+    <h2 class="font-display text-[13px] font-bold uppercase tracking-[0.18em]">BOLSA (<span data-bag-count>0</span>)</h2>
+    <button type="button" data-close-overlays class="cursor-pointer text-xs uppercase tracking-[0.14em] text-muted-foreground transition-colors hover:text-foreground">CERRAR</button>
+  </div>
+  <div id="bag-items" class="flex-1 overflow-y-auto p-6"></div>
+  <div id="bag-footer" hidden class="border-t border-border p-6">
+    <div class="mb-4 flex items-baseline justify-between text-sm">
+      <span>Subtotal</span>
+      <strong class="tabular-nums">&euro;<span id="bag-subtotal">0</span></strong>
+    </div>
+    <button type="button" id="checkout-btn" class="w-full cursor-pointer bg-primary px-6 py-4 text-center text-xs font-semibold uppercase tracking-[0.16em] text-primary-foreground transition-colors hover:bg-accent">CONTINUAR AL PAGO</button>
+  </div>
+</aside>
+
+<a href="https://wa.me/34614319880?text=Hola%2C%20tengo%20una%20consulta%20sobre%20la%20colecci%C3%B3n%20La%20Base%20de%20VULL." target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp" class="vull-whatsapp">
+  <span class="vull-whatsapp-label" aria-hidden="true">WhatsApp</span>
+  <span class="vull-whatsapp-icon"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></span>
+</a>
+
+<section id="toaster" class="vull-toaster" aria-live="polite" aria-label="Notificaciones"></section>
+
+<script src="js/catalog.js"></script>
+<script src="js/store.js"></script>
+<script src="js/home.js"></script>
+<script src="js/products.js"></script>
+<script src="js/brand.js"></script>
+</body>
+</html>
